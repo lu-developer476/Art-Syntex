@@ -237,17 +237,9 @@ export default function MainLayout({ children }: MainLayoutProps) {
       </I18nProvider>
 
       <footer className="mt-6 border-t border-purple-500/40 pt-3 text-center text-[9px] leading-relaxed tracking-wide text-purple-200 sm:text-[10px] md:text-xs">
-        <div className="flex flex-col items-center gap-0.5">
-          <p className="max-w-3xl text-[8px] font-medium uppercase leading-relaxed tracking-[0.12em] text-purple-300/80 sm:text-[9px] md:max-w-none md:whitespace-nowrap md:text-[10px]">
-            {t('footerDescription')}
-          </p>
-          <p className="text-[9px] sm:text-[10px] md:text-[11px]">
-            © {new Date().getFullYear()} Todos los derechos reservados - Diseño y Programación realizado por <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">Lucas Montenegro</a> ®
-          </p>
-          <p className="text-[8px] sm:text-[9px] md:text-[10px]">
-            Built with React.js, Next.js, TypeScript & Tailwind CSS • UX/UI Interface • Database and Deploy by Firebase ®
-          </p>
-        </div>
+        <p className="text-[9px] sm:text-[10px] md:text-xs">
+          © {new Date().getFullYear()} Todos los derechos reservados - Diseño y Programación realizado por <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">Lucas Montenegro</a> ®
+        </p>
       </footer>
     </div>
   )
