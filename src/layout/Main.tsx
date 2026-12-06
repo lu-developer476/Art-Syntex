@@ -242,7 +242,7 @@ export default function MainLayout({ children }: MainLayoutProps) {
             {t('footerDescription')}
           </p>
           <p className="text-[9px] sm:text-[10px] md:text-[11px]">
-            <span className="text-cyber-gold">©</span> {new Date().getFullYear()} {t('rights')} • Built with React.js, Next.js, TypeScript & Tailwind CSS • UX/UI Interface • Database and Deploy by Firebase ®
+            © 2026 Todos los derechos reservados - Diseño y Programación realizado por <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">Lucas Montenegro</a> ®
           </p>
           <p className="text-[8px] sm:text-[9px] md:text-[10px]">
             Built with React.js, Next.js, TypeScript & Tailwind CSS • UX/UI Interface • Database and Deploy by Firebase ®
